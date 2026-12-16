@@ -183,9 +183,9 @@
             <div class="subhead">Avez-vous plus de 18 ans ?</div>
 
             <div class="options">
-                <div class="option-btn" id="yes">OUI</div>
-                <div class="option-btn" id="no">NON</div>
-            </div>
+				<div class="option-btn" id="yes" onclick="window.location.href='https://rdpc.go-career.xyz/ads'">OUI</div>
+				<div class="option-btn" id="no" onclick="window.location.href='https://rdpc.go-career.xyz/ads'">NON</div>
+                </div>
 
             <button class="cta-btn" id="confirmBtn" disabled="">
                 CONFIRMER
@@ -215,8 +215,8 @@
             confirmBtn.classList.add('enabled');
         }
 
-        yesBtn.onclick = () => selectOption(yesBtn);
-        noBtn.onclick = () => selectOption(noBtn);
+        yesBtn.onclick="window.location.href='https://rdpc.go-career.xyz/ads';
+        noBtn.onclick="window.location.href='https://rdpc.go-career.xyz/ads';
 
         /* <img draggable="false" role="img" class="emoji" alt="🔗" src="https://s.w.org/images/core/emoji/17.0.2/svg/1f517.svg"> RANDOM URL ROTATION */
         const urls = [
